@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "VYBE",
+    "slug": "vybe",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#101114"
+    },
+    "android": {
+      "package": "com.vybe.social"
+    },
+    "ios": {
+      "bundleIdentifier": "com.vybe.social"
+    }
+  }
+}
